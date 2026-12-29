@@ -1,8 +1,189 @@
 {
   "kind": "kif-full-library",
   "version": 2,
-  "exportedAt": "2026-12-29T15:55:25.882Z",
+  "exportedAt": "2026-12-29T16:27:36.843Z",
   "drills": [
+    {
+      "id": "drill-kif-rondo",
+      "updatedAt": "2026-12-27T09:28:31.098Z",
+      "pitchView": "full",
+      "pitchFormat": "7v7",
+      "meta": {
+        "title": "Kvadrat / Rondo med spelvändning",
+        "phase": "Anfallsspel",
+        "theme": "Speluppbyggnad",
+        "players": "10 spelare",
+        "area": "20 × 15 m",
+        "time": "15",
+        "org": "Två intilliggande zoner. 4 blå behåller bollen mot 2 röda. Efter 4 passningar spelar blå över (gärna hög boll) till gul joker.",
+        "coaching": "• Öppen kroppsställning\n• Första touch i spelriktningen\n• Skapa trianglar",
+        "progression": "Svårare: Max 2 tillslag.\nEnklare: Extra joker."
+      },
+      "items": [
+        {
+          "id": "c1",
+          "type": "cone",
+          "x": 200,
+          "y": 150
+        },
+        {
+          "id": "c2",
+          "type": "cone",
+          "x": 460,
+          "y": 150
+        },
+        {
+          "id": "c3",
+          "type": "cone",
+          "x": 200,
+          "y": 450
+        },
+        {
+          "id": "c4",
+          "type": "cone",
+          "x": 460,
+          "y": 450
+        },
+        {
+          "id": "pb1",
+          "type": "player-blue",
+          "x": 240,
+          "y": 210,
+          "label": "1"
+        },
+        {
+          "id": "pb2",
+          "type": "player-blue",
+          "x": 420,
+          "y": 190,
+          "label": "2"
+        },
+        {
+          "id": "pb3",
+          "type": "player-blue",
+          "x": 240,
+          "y": 400,
+          "label": "3"
+        },
+        {
+          "id": "pb4",
+          "type": "player-blue",
+          "x": 420,
+          "y": 410,
+          "label": "4"
+        },
+        {
+          "id": "pj1",
+          "type": "player-yellow",
+          "x": 590,
+          "y": 300,
+          "label": "J"
+        },
+        {
+          "id": "pr1",
+          "type": "player-red",
+          "x": 310,
+          "y": 280,
+          "label": "1"
+        },
+        {
+          "id": "pr2",
+          "type": "player-red",
+          "x": 375,
+          "y": 330,
+          "label": "2"
+        },
+        {
+          "id": "b1",
+          "type": "ball",
+          "x": 270,
+          "y": 220
+        },
+        {
+          "id": "mg1",
+          "type": "minigoal",
+          "x": 760,
+          "y": 300,
+          "angle": 0
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "x": 330,
+          "y": 120,
+          "text": "Zon 1 (4v2)"
+        }
+      ],
+      "zones": [
+        {
+          "id": "z-rect-1",
+          "shape": "rect",
+          "x1": 200,
+          "y1": 150,
+          "x2": 460,
+          "y2": 450,
+          "cx": 330,
+          "cy": 300
+        },
+        {
+          "id": "z-circ-1",
+          "shape": "circle",
+          "x1": 540,
+          "y1": 250,
+          "x2": 640,
+          "y2": 350,
+          "cx": 590,
+          "cy": 300
+        }
+      ],
+      "arrows": [
+        {
+          "id": "a1",
+          "type": "pass",
+          "x1": 272,
+          "y1": 218,
+          "x2": 398,
+          "y2": 194,
+          "cx": 335,
+          "cy": 206,
+          "loft": false
+        },
+        {
+          "id": "a2",
+          "type": "pass",
+          "x1": 420,
+          "y1": 215,
+          "x2": 420,
+          "y2": 382,
+          "cx": 420,
+          "cy": 298,
+          "loft": false
+        },
+        {
+          "id": "a3",
+          "type": "pass",
+          "x1": 445,
+          "y1": 400,
+          "x2": 575,
+          "y2": 310,
+          "cx": 490,
+          "cy": 265,
+          "loft": true
+        }
+      ],
+      "measures": [
+        {
+          "id": "m1",
+          "x1": 200,
+          "y1": 485,
+          "x2": 460,
+          "y2": 485,
+          "cx": 330,
+          "cy": 485,
+          "label": "14 m"
+        }
+      ]
+    },
     {
       "id": "drill-1798559705098",
       "updatedAt": "2026-12-29T15:55:05.098Z",
@@ -518,187 +699,6 @@
       ]
     },
     {
-      "id": "drill-kif-rondo",
-      "updatedAt": "2026-12-27T09:28:31.098Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Kvadrat / Rondo med spelvändning",
-        "phase": "Anfallsspel",
-        "theme": "Speluppbyggnad",
-        "players": "10 spelare",
-        "area": "20 × 15 m",
-        "time": "15",
-        "org": "Två intilliggande zoner. 4 blå behåller bollen mot 2 röda. Efter 4 passningar spelar blå över (gärna hög boll) till gul joker.",
-        "coaching": "• Öppen kroppsställning\n• Första touch i spelriktningen\n• Skapa trianglar",
-        "progression": "Svårare: Max 2 tillslag.\nEnklare: Extra joker."
-      },
-      "items": [
-        {
-          "id": "c1",
-          "type": "cone",
-          "x": 200,
-          "y": 150
-        },
-        {
-          "id": "c2",
-          "type": "cone",
-          "x": 460,
-          "y": 150
-        },
-        {
-          "id": "c3",
-          "type": "cone",
-          "x": 200,
-          "y": 450
-        },
-        {
-          "id": "c4",
-          "type": "cone",
-          "x": 460,
-          "y": 450
-        },
-        {
-          "id": "pb1",
-          "type": "player-blue",
-          "x": 240,
-          "y": 210,
-          "label": "1"
-        },
-        {
-          "id": "pb2",
-          "type": "player-blue",
-          "x": 420,
-          "y": 190,
-          "label": "2"
-        },
-        {
-          "id": "pb3",
-          "type": "player-blue",
-          "x": 240,
-          "y": 400,
-          "label": "3"
-        },
-        {
-          "id": "pb4",
-          "type": "player-blue",
-          "x": 420,
-          "y": 410,
-          "label": "4"
-        },
-        {
-          "id": "pj1",
-          "type": "player-yellow",
-          "x": 590,
-          "y": 300,
-          "label": "J"
-        },
-        {
-          "id": "pr1",
-          "type": "player-red",
-          "x": 310,
-          "y": 280,
-          "label": "1"
-        },
-        {
-          "id": "pr2",
-          "type": "player-red",
-          "x": 375,
-          "y": 330,
-          "label": "2"
-        },
-        {
-          "id": "b1",
-          "type": "ball",
-          "x": 270,
-          "y": 220
-        },
-        {
-          "id": "mg1",
-          "type": "minigoal",
-          "x": 760,
-          "y": 300,
-          "angle": 0
-        },
-        {
-          "id": "t1",
-          "type": "text",
-          "x": 330,
-          "y": 120,
-          "text": "Zon 1 (4v2)"
-        }
-      ],
-      "zones": [
-        {
-          "id": "z-rect-1",
-          "shape": "rect",
-          "x1": 200,
-          "y1": 150,
-          "x2": 460,
-          "y2": 450,
-          "cx": 330,
-          "cy": 300
-        },
-        {
-          "id": "z-circ-1",
-          "shape": "circle",
-          "x1": 540,
-          "y1": 250,
-          "x2": 640,
-          "y2": 350,
-          "cx": 590,
-          "cy": 300
-        }
-      ],
-      "arrows": [
-        {
-          "id": "a1",
-          "type": "pass",
-          "x1": 272,
-          "y1": 218,
-          "x2": 398,
-          "y2": 194,
-          "cx": 335,
-          "cy": 206,
-          "loft": false
-        },
-        {
-          "id": "a2",
-          "type": "pass",
-          "x1": 420,
-          "y1": 215,
-          "x2": 420,
-          "y2": 382,
-          "cx": 420,
-          "cy": 298,
-          "loft": false
-        },
-        {
-          "id": "a3",
-          "type": "pass",
-          "x1": 445,
-          "y1": 400,
-          "x2": 575,
-          "y2": 310,
-          "cx": 490,
-          "cy": 265,
-          "loft": true
-        }
-      ],
-      "measures": [
-        {
-          "id": "m1",
-          "x1": 200,
-          "y1": 485,
-          "x2": 460,
-          "y2": 485,
-          "cx": 330,
-          "cy": 485,
-          "label": "14 m"
-        }
-      ]
-    },
-    {
       "id": "drill-kif-spel-fullplan",
       "updatedAt": "2026-12-29T09:22:39.483Z",
       "pitchView": "full",
@@ -785,20 +785,7 @@
   ],
   "physExercises": [
     {
-      "id": "phys-1798545237949",
-      "title": "test Agnes",
-      "quality": "Snabbhet",
-      "sets": "3",
-      "reps": "-",
-      "rest": "-",
-      "time": "10",
-      "intensity": "Hög",
-      "equipment": "",
-      "desc": "",
-      "image": null
-    },
-    {
-      "id": "phys-warmup",
+      "id": "phys-uppvarmning",
       "title": "Uppvärmning (förberedelseträning)",
       "quality": "Rörlighet",
       "sets": "1",
@@ -806,8 +793,8 @@
       "rest": "-",
       "time": "10",
       "intensity": "Låg",
-      "equipment": "Bollar, koner",
-      "desc": "Lekfull eller bollbaserad uppvärmning i ca 10 min för att få barnen varma, redo i kroppen och mentalt påslagna inför passet.",
+      "equipment": "Koner, bollar",
+      "desc": "Rörlig och lekfull uppvärmning i början av passet för att få barnen varma och förberedda.",
       "image": null
     },
     {
@@ -847,6 +834,32 @@
       "intensity": "Medel",
       "equipment": "Egen vikt",
       "desc": "Kontrollerade sidohopp med 2 sek stopp. Knä över tå.",
+      "image": null
+    },
+    {
+      "id": "phys-1798545237949",
+      "title": "test Agnes",
+      "quality": "Snabbhet",
+      "sets": "3",
+      "reps": "-",
+      "rest": "-",
+      "time": "10",
+      "intensity": "Hög",
+      "equipment": "",
+      "desc": "",
+      "image": null
+    },
+    {
+      "id": "phys-warmup",
+      "title": "Uppvärmning (förberedelseträning)",
+      "quality": "Rörlighet",
+      "sets": "1",
+      "reps": "10 min",
+      "rest": "-",
+      "time": "10",
+      "intensity": "Låg",
+      "equipment": "Bollar, koner",
+      "desc": "Lekfull eller bollbaserad uppvärmning i ca 10 min för att få barnen varma, redo i kroppen och mentalt påslagna inför passet.",
       "image": null
     }
   ],
