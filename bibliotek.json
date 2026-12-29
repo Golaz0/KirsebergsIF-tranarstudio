@@ -1,7 +1,7 @@
 {
   "kind": "kif-full-library",
   "version": 2,
-  "exportedAt": "2026-12-29T14:15:00.000Z",
+  "exportedAt": "2026-12-29T14:11:06.789Z",
   "drills": [
     {
       "id": "drill-kif-rondo",
@@ -20,32 +20,162 @@
         "progression": "Svårare: Max 2 tillslag.\nEnklare: Extra joker."
       },
       "items": [
-        { "id": "c1", "type": "cone", "x": 200, "y": 150 },
-        { "id": "c2", "type": "cone", "x": 460, "y": 150 },
-        { "id": "c3", "type": "cone", "x": 200, "y": 450 },
-        { "id": "c4", "type": "cone", "x": 460, "y": 450 },
-        { "id": "pb1", "type": "player-blue", "x": 240, "y": 210, "label": "1" },
-        { "id": "pb2", "type": "player-blue", "x": 420, "y": 190, "label": "2" },
-        { "id": "pb3", "type": "player-blue", "x": 240, "y": 400, "label": "3" },
-        { "id": "pb4", "type": "player-blue", "x": 420, "y": 410, "label": "4" },
-        { "id": "pj1", "type": "player-yellow", "x": 590, "y": 300, "label": "J" },
-        { "id": "pr1", "type": "player-red", "x": 310, "y": 280, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 375, "y": 330, "label": "2" },
-        { "id": "b1", "type": "ball", "x": 270, "y": 220 },
-        { "id": "mg1", "type": "minigoal", "x": 760, "y": 300, "angle": 0 },
-        { "id": "t1", "type": "text", "x": 330, "y": 120, "text": "Zon 1 (4v2)" }
+        {
+          "id": "c1",
+          "type": "cone",
+          "x": 200,
+          "y": 150
+        },
+        {
+          "id": "c2",
+          "type": "cone",
+          "x": 460,
+          "y": 150
+        },
+        {
+          "id": "c3",
+          "type": "cone",
+          "x": 200,
+          "y": 450
+        },
+        {
+          "id": "c4",
+          "type": "cone",
+          "x": 460,
+          "y": 450
+        },
+        {
+          "id": "pb1",
+          "type": "player-blue",
+          "x": 240,
+          "y": 210,
+          "label": "1"
+        },
+        {
+          "id": "pb2",
+          "type": "player-blue",
+          "x": 420,
+          "y": 190,
+          "label": "2"
+        },
+        {
+          "id": "pb3",
+          "type": "player-blue",
+          "x": 240,
+          "y": 400,
+          "label": "3"
+        },
+        {
+          "id": "pb4",
+          "type": "player-blue",
+          "x": 420,
+          "y": 410,
+          "label": "4"
+        },
+        {
+          "id": "pj1",
+          "type": "player-yellow",
+          "x": 590,
+          "y": 300,
+          "label": "J"
+        },
+        {
+          "id": "pr1",
+          "type": "player-red",
+          "x": 310,
+          "y": 280,
+          "label": "1"
+        },
+        {
+          "id": "pr2",
+          "type": "player-red",
+          "x": 375,
+          "y": 330,
+          "label": "2"
+        },
+        {
+          "id": "b1",
+          "type": "ball",
+          "x": 270,
+          "y": 220
+        },
+        {
+          "id": "mg1",
+          "type": "minigoal",
+          "x": 760,
+          "y": 300,
+          "angle": 0
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "x": 330,
+          "y": 120,
+          "text": "Zon 1 (4v2)"
+        }
       ],
       "zones": [
-        { "id": "z-rect-1", "shape": "rect", "x1": 200, "y1": 150, "x2": 460, "y2": 450 },
-        { "id": "z-circ-1", "shape": "circle", "x1": 540, "y1": 250, "x2": 640, "y2": 350 }
+        {
+          "id": "z-rect-1",
+          "shape": "rect",
+          "x1": 200,
+          "y1": 150,
+          "x2": 460,
+          "y2": 450
+        },
+        {
+          "id": "z-circ-1",
+          "shape": "circle",
+          "x1": 540,
+          "y1": 250,
+          "x2": 640,
+          "y2": 350
+        }
       ],
       "arrows": [
-        { "id": "a1", "type": "pass", "x1": 272, "y1": 218, "x2": 398, "y2": 194, "cx": 335, "cy": 206, "loft": false },
-        { "id": "a2", "type": "pass", "x1": 420, "y1": 215, "x2": 420, "y2": 382, "cx": 420, "cy": 298, "loft": false },
-        { "id": "a3", "type": "pass", "x1": 445, "y1": 400, "x2": 575, "y2": 310, "cx": 490, "cy": 265, "loft": true }
+        {
+          "id": "a1",
+          "type": "pass",
+          "x1": 272,
+          "y1": 218,
+          "x2": 398,
+          "y2": 194,
+          "cx": 335,
+          "cy": 206,
+          "loft": false
+        },
+        {
+          "id": "a2",
+          "type": "pass",
+          "x1": 420,
+          "y1": 215,
+          "x2": 420,
+          "y2": 382,
+          "cx": 420,
+          "cy": 298,
+          "loft": false
+        },
+        {
+          "id": "a3",
+          "type": "pass",
+          "x1": 445,
+          "y1": 400,
+          "x2": 575,
+          "y2": 310,
+          "cx": 490,
+          "cy": 265,
+          "loft": true
+        }
       ],
       "measures": [
-        { "id": "m1", "x1": 200, "y1": 485, "x2": 460, "y2": 485, "label": "14 m" }
+        {
+          "id": "m1",
+          "x1": 200,
+          "y1": 485,
+          "x2": 460,
+          "y2": 485,
+          "label": "14 m"
+        }
       ]
     },
     {
@@ -65,504 +195,54 @@
         "progression": "Variera med bonuspoäng för mål kopplade till dagens tema."
       },
       "items": [
-        { "id": "b1", "type": "ball", "x": 500, "y": 350 },
-        { "id": "pb1", "type": "player-blue", "x": 260, "y": 240, "label": "1" },
-        { "id": "pb2", "type": "player-blue", "x": 260, "y": 460, "label": "2" },
-        { "id": "pb3", "type": "player-blue", "x": 420, "y": 350, "label": "3" },
-        { "id": "pr1", "type": "player-red", "x": 740, "y": 240, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 740, "y": 460, "label": "2" },
-        { "id": "pr3", "type": "player-red", "x": 580, "y": 350, "label": "3" }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-3",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "half",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Speluppbyggnad 4v2 från målvakt",
-        "phase": "Anfallsspel",
-        "theme": "Speluppbyggnad",
-        "players": "8 spelare",
-        "area": "Halvplan 7v7",
-        "time": "15",
-        "org": "Målvakt + 3 utespelare spelar upp förbi 2 röda presspelare mot två minimål vid mittlinjen.",
-        "coaching": "• Spela på bortre fot\n• Bredd i uppspelet\n• Hitta spelbarhet centralt",
-        "progression": "Lägg till en tredje försvarare efter 8 sekunder."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 450, "y": 100, "label": "MV" },
-        { "id": "pb2", "type": "player-blue", "x": 220, "y": 210, "label": "2" },
-        { "id": "pb3", "type": "player-blue", "x": 680, "y": 210, "label": "3" },
-        { "id": "pb4", "type": "player-blue", "x": 450, "y": 280, "label": "4" },
-        { "id": "pr1", "type": "player-red", "x": 360, "y": 350, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 540, "y": 350, "label": "2" },
-        { "id": "mg1", "type": "minigoal", "x": 240, "y": 600, "angle": 0 },
-        { "id": "mg2", "type": "minigoal", "x": 660, "y": 600, "angle": 0 },
-        { "id": "b1", "type": "ball", "x": 450, "y": 128 }
-      ],
-      "zones": [],
-      "arrows": [
-        { "id": "a1", "type": "pass", "x1": 432, "y1": 128, "x2": 240, "y2": 200, "cx": 336, "cy": 164, "loft": false }
-      ],
-      "measures": []
-    },
-    {
-      "id": "drill-4",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Passningstriangel med väggspel",
-        "phase": "Anfallsspel",
-        "theme": "Speluppbyggnad",
-        "players": "6–12 spelare",
-        "area": "18 × 14 m",
-        "time": "12",
-        "org": "Spelare passar runt i en triangel. Varannan passning sker som ett snabbt väggspel runt kon.",
-        "coaching": "• Timing i löpningen\n• Hård och precis passning\n• Rättvänd mottagning",
-        "progression": "Byt riktning på signal."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 300, "y": 420, "label": "1" },
-        { "id": "pb2", "type": "player-blue", "x": 500, "y": 210, "label": "2" },
-        { "id": "pb3", "type": "player-blue", "x": 700, "y": 420, "label": "3" },
-        { "id": "c1", "type": "cone", "x": 500, "y": 250 },
-        { "id": "b1", "type": "ball", "x": 325, "y": 405 }
-      ],
-      "zones": [],
-      "arrows": [
-        { "id": "a1", "type": "pass", "x1": 320, "y1": 400, "x2": 480, "y2": 225, "cx": 400, "cy": 312, "loft": false },
-        { "id": "a2", "type": "run", "x1": 515, "y1": 225, "x2": 680, "y2": 400, "cx": 600, "cy": 312, "loft": false }
-      ],
-      "measures": []
-    },
-    {
-      "id": "drill-5",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Possession 3v3+2 med djup",
-        "phase": "Anfallsspel",
-        "theme": "Speluppbyggnad",
-        "players": "8 spelare",
-        "area": "22 × 16 m",
-        "time": "15",
-        "org": "Två lag om 3 spelare + 2 gula målspelare på kortsidorna. Poäng när bollen spelas från ena kortsidan till den andra.",
-        "coaching": "• Speldjup och spelbredd\n• Hitta vinklar runt motståndare\n• Spela enkelt under press",
-        "progression": "Max 3 touch."
-      },
-      "items": [
-        { "id": "pj1", "type": "player-yellow", "x": 200, "y": 350, "label": "J1" },
-        { "id": "pj2", "type": "player-yellow", "x": 800, "y": 350, "label": "J2" },
-        { "id": "pb1", "type": "player-blue", "x": 400, "y": 260, "label": "1" },
-        { "id": "pb2", "type": "player-blue", "x": 520, "y": 420, "label": "2" },
-        { "id": "pr1", "type": "player-red", "x": 480, "y": 280, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 580, "y": 380, "label": "2" },
-        { "id": "b1", "type": "ball", "x": 230, "y": 350 }
-      ],
-      "zones": [
-        { "id": "z1", "shape": "rect", "x1": 240, "y1": 180, "x2": 760, "y2": 520 }
-      ],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-6",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Snabb kontring 2v1 mot mål",
-        "phase": "Anfallsspel",
-        "theme": "Kontring",
-        "players": "8–12 spelare",
-        "area": "30 × 20 m",
-        "time": "15",
-        "org": "Två blå anfallare startar mot en röd försvarare. Max 6 sekunder på sig att avsluta.",
-        "coaching": "• Driv bollen med fart mot försvararen\n• Välj rätt ögonblick för pass eller skott\n• Håll avstånd i bredd",
-        "progression": "Lägg till en jagande försvarare bakifrån."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 250, "y": 250, "label": "1" },
-        { "id": "pb2", "type": "player-blue", "x": 250, "y": 450, "label": "2" },
-        { "id": "pr1", "type": "player-red", "x": 620, "y": 350, "label": "1" },
-        { "id": "b1", "type": "ball", "x": 280, "y": 255 }
-      ],
-      "zones": [],
-      "arrows": [
-        { "id": "a1", "type": "dribble", "x1": 285, "y1": 255, "x2": 520, "y2": 320, "cx": 400, "cy": 280, "loft": false },
-        { "id": "a2", "type": "run", "x1": 280, "y1": 450, "x2": 620, "y2": 450, "cx": 450, "cy": 450, "loft": false }
-      ],
-      "measures": []
-    },
-    {
-      "id": "drill-7",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Djupledskontring 3v2",
-        "phase": "Anfallsspel",
-        "theme": "Kontring",
-        "players": "10–14 spelare",
-        "area": "40 × 30 m",
-        "time": "15",
-        "org": "Blått lag anfaller i numerärt överläge 3v2. Om rött vinner boll får de kontra mot två minimål.",
-        "coaching": "• Hot i djupled direkt\n• Överlappning på kanten\n• Snabbt avslut",
-        "progression": "Lägg till tidskrav på 8 sek."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 300, "y": 350, "label": "1" },
-        { "id": "pb2", "type": "player-blue", "x": 340, "y": 200, "label": "2" },
-        { "id": "pb3", "type": "player-blue", "x": 340, "y": 500, "label": "3" },
-        { "id": "pr1", "type": "player-red", "x": 640, "y": 280, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 640, "y": 420, "label": "2" },
-        { "id": "b1", "type": "ball", "x": 325, "y": 350 }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-8",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "5v5",
-      "meta": {
-        "title": "1v1 med vändning och skott",
-        "phase": "Anfallsspel",
-        "theme": "Komma till avslut och göra mål",
-        "players": "8–12 spelare",
-        "area": "20 × 15 m",
-        "time": "12",
-        "org": "Anfallare tar emot passning felvänd, vänder bort försvararen med en fint och avslutar.",
-        "coaching": "• Kolla axeln före mottagning\n• Explosiv första touch\n• Avslut med bredsida/vrist",
-        "progression": "Bjud in målvakt för realistiska avslut."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 450, "y": 350, "label": "1" },
-        { "id": "pr1", "type": "player-red", "x": 540, "y": 350, "label": "1" },
-        { "id": "b1", "type": "ball", "x": 420, "y": 350 }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-9",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "half",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Inlägg och avslut i boxen",
-        "phase": "Anfallsspel",
-        "theme": "Komma till avslut och göra mål",
-        "players": "10–14 spelare",
-        "area": "Halvplan 7v7",
-        "time": "15",
-        "org": "Ytterspelare driver längs kanten och slår inlägg. Två anfallare löper mot första och bortre ytan.",
-        "coaching": "• Kvalitativ löpning i box\n• Kommunicera vilken yta\n• Titta upp före inlägg",
-        "progression": "Lägg in en mittback som försvarar boxen."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 160, "y": 420, "label": "7" },
-        { "id": "pb2", "type": "player-blue", "x": 410, "y": 380, "label": "9" },
-        { "id": "pb3", "type": "player-blue", "x": 530, "y": 390, "label": "11" },
-        { "id": "b1", "type": "ball", "x": 180, "y": 410 }
-      ],
-      "zones": [],
-      "arrows": [
-        { "id": "a1", "type": "dribble", "x1": 165, "y1": 400, "x2": 165, "y2": 180, "cx": 165, "cy": 290, "loft": false },
-        { "id": "a2", "type": "pass", "x1": 175, "y1": 175, "x2": 430, "y2": 195, "cx": 310, "cy": 120, "loft": true }
-      ],
-      "measures": []
-    },
-    {
-      "id": "drill-10",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "5v5",
-      "meta": {
-        "title": "Avslutstävling med väggspel",
-        "phase": "Anfallsspel",
-        "theme": "Komma till avslut och göra mål",
-        "players": "8–14 spelare",
-        "area": "25 × 18 m",
-        "time": "12",
-        "org": "Två lag tävlar. Väggspel med tränare/joker ger direkt avslutsläge. Flest mål på 4 min vinner.",
-        "coaching": "• Skott med bra kroppsbalans\n• Returlöpning efter skott",
-        "progression": "Endast direktskott."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 320, "y": 240, "label": "1" },
-        { "id": "pj1", "type": "player-yellow", "x": 520, "y": 240, "label": "J" },
-        { "id": "b1", "type": "ball", "x": 345, "y": 240 }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-11",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Omställning 4v4 efter bollförlust",
-        "phase": "Omställning",
-        "theme": "Omställning från anfall till försvar",
-        "players": "8–12 spelare",
-        "area": "30 × 20 m",
-        "time": "15",
-        "org": "När ett lag tappar bollen har de 5 sekunder på sig att återerövra den i hög press (motpress).",
-        "coaching": "• Reagera direkt vid bollförlust\n• Stäng närmaste passningsväg\n• Press + täckning",
-        "progression": "Bonuspoäng för bollvinst inom 5 sek."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 380, "y": 260, "label": "1" },
-        { "id": "pb2", "type": "player-blue", "x": 450, "y": 420, "label": "2" },
-        { "id": "pr1", "type": "player-red", "x": 560, "y": 290, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 620, "y": 410, "label": "2" },
-        { "id": "b1", "type": "ball", "x": 540, "y": 290 }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-12",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Snabb omställning F→A i 2 zoner",
-        "phase": "Omställning",
-        "theme": "Omställning från försvar till anfall",
-        "players": "10 spelare",
-        "area": "35 × 25 m",
-        "time": "15",
-        "org": "Vid bollvinst ska bollen spelas framåt in i anfallszon inom 3 sekunder.",
-        "coaching": "• Blicken framåt direkt vid bollvinst\n• Explodera i djupled",
-        "progression": "Lägg till en extra försvarare i anfallszonen."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 300, "y": 350, "label": "1" },
-        { "id": "pb2", "type": "player-blue", "x": 680, "y": 260, "label": "2" },
-        { "id": "b1", "type": "ball", "x": 325, "y": 350 }
-      ],
-      "zones": [
-        { "id": "z1", "shape": "line", "x1": 500, "y1": 80, "x2": 500, "y2": 620 }
-      ],
-      "arrows": [
-        { "id": "a1", "type": "pass", "x1": 330, "y1": 345, "x2": 660, "y2": 265, "cx": 495, "cy": 305, "loft": false }
-      ],
-      "measures": []
-    },
-    {
-      "id": "drill-13",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "5v5",
-      "meta": {
-        "title": "Kontringsmål 3v3 med västar",
-        "phase": "Omställning",
-        "theme": "Omställning från försvar till anfall",
-        "players": "9–12 spelare",
-        "area": "25 × 18 m",
-        "time": "15",
-        "org": "Tre lag. Vinnande lag står kvar, förlorande byter ut. Högt tempo och omedelbar omställning vid mål eller brytning.",
-        "coaching": "• Snabb spelbarhet\n• Våga ta avslut tidigt",
-        "progression": "2 poäng för mål inom 5 sek efter brytning."
-      },
-      "items": [
-        { "id": "mg1", "type": "minigoal", "x": 120, "y": 350, "angle": 90 },
-        { "id": "mg2", "type": "minigoal", "x": 880, "y": 350, "angle": 90 },
-        { "id": "b1", "type": "ball", "x": 500, "y": 350 }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-14",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Hemåtlöpning & rädda omställning",
-        "phase": "Omställning",
-        "theme": "Omställning från anfall till försvar",
-        "players": "10–12 spelare",
-        "area": "40 × 30 m",
-        "time": "15",
-        "org": "Försvararna sprintar hem förbi en konlinje innan de får försvara mot anfallarnas kontring.",
-        "coaching": "• Högsta fart hem mot eget mål\n• Kommunikation om vem som tar bollhållare",
-        "progression": "Variera startavståndet."
-      },
-      "items": [
-        { "id": "pr1", "type": "player-red", "x": 450, "y": 240, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 450, "y": 460, "label": "2" },
-        { "id": "pb1", "type": "player-blue", "x": 560, "y": 350, "label": "1" }
-      ],
-      "zones": [],
-      "arrows": [
-        { "id": "a1", "type": "run", "x1": 450, "y1": 240, "x2": 720, "y2": 290, "cx": 585, "cy": 265, "loft": false }
-      ],
-      "measures": []
-    },
-    {
-      "id": "drill-15",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Pressfälla 4v4 vid sidlinje",
-        "phase": "Försvarsspel",
-        "theme": "Återerövring av bollen",
-        "players": "8–12 spelare",
-        "area": "30 × 20 m",
-        "time": "15",
-        "org": "Försvararna styr spelet ut mot sidlinjen och sätter in pressfälla när bollen spelas till ytterzonen.",
-        "coaching": "• Snedställd press\n• Täckning och understöd nära boll",
-        "progression": "Bonuspoäng vid bollvinst i ytterzon."
-      },
-      "items": [
-        { "id": "pr1", "type": "player-red", "x": 380, "y": 220, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 480, "y": 300, "label": "2" },
-        { "id": "pb1", "type": "player-blue", "x": 310, "y": 170, "label": "1" }
-      ],
-      "zones": [
-        { "id": "z1", "shape": "rect", "x1": 150, "y1": 80, "x2": 850, "y2": 220 }
-      ],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-16",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Press & täckning 2v2",
-        "phase": "Försvarsspel",
-        "theme": "Återerövring av bollen",
-        "players": "8–12 spelare",
-        "area": "22 × 18 m",
-        "time": "15",
-        "org": "Två röda försvarar mot två blå anfallare. Fokus på avståndet mellan pressare och täckare.",
-        "coaching": "• Närmaste spelare sätter press\n• Täckare står snett bakom\n• Prata hela tiden",
-        "progression": "Utöka till 3v3."
-      },
-      "items": [
-        { "id": "pr1", "type": "player-red", "x": 540, "y": 290, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 630, "y": 390, "label": "2" },
-        { "id": "pb1", "type": "player-blue", "x": 420, "y": 290, "label": "1" },
-        { "id": "pb2", "type": "player-blue", "x": 420, "y": 420, "label": "2" }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-17",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "half",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Förhindra speluppbyggnad (Hög press)",
-        "phase": "Försvarsspel",
-        "theme": "Förhindra speluppbyggnad",
-        "players": "10–12 spelare",
-        "area": "Halvplan 7v7",
-        "time": "15",
-        "org": "Röda laget pressar högt för att tvinga blått lag till misstag eller långboll vid inspark.",
-        "coaching": "• Stäng spelväg in centralt\n• Gemensam press-signal",
-        "progression": "Poäng till rött vid bollvinst på offensiv planhalva."
-      },
-      "items": [
-        { "id": "pr1", "type": "player-red", "x": 360, "y": 260, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 540, "y": 260, "label": "2" },
-        { "id": "pb1", "type": "player-blue", "x": 450, "y": 110, "label": "MV" }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-18",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Centrering & överflyttning i 4-zon",
-        "phase": "Försvarsspel",
-        "theme": "Förhindra speluppbyggnad",
-        "players": "10–12 spelare",
-        "area": "35 × 25 m",
-        "time": "15",
-        "org": "Blått lag passar i sidled. Rött lag flyttar i sidled som en enhet för att alltid vara kompakt.",
-        "coaching": "• Korta avstånd i lagdel\n• Flytta när bollen rullar\n• Stäng luckan centralt",
-        "progression": "Tillåt genomskärande passningar för poäng."
-      },
-      "items": [
-        { "id": "pr1", "type": "player-red", "x": 380, "y": 350, "label": "1" },
-        { "id": "pr2", "type": "player-red", "x": 480, "y": 350, "label": "2" },
-        { "id": "pr3", "type": "player-red", "x": 580, "y": 350, "label": "3" }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-19",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "half",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "Skydda straffområdet 3v3",
-        "phase": "Försvarsspel",
-        "theme": "Förhindra och rädda avslut",
-        "players": "8–10 spelare",
-        "area": "Halvplan (straffområde)",
-        "time": "15",
-        "org": "Tre röda försvarare + målvakt skyddar målet mot tre blå anfallare. Fokus på att blockera skott och markera i box.",
-        "coaching": "• Rätt sida om motståndaren\n• Täck skottlinjen\n• Markering nära mål",
-        "progression": "Anfallarna får börja från 20 m med fart."
-      },
-      "items": [
-        { "id": "pr1", "type": "player-red", "x": 450, "y": 140, "label": "MV" },
-        { "id": "pr2", "type": "player-red", "x": 350, "y": 240, "label": "2" },
-        { "id": "pr3", "type": "player-red", "x": 550, "y": 240, "label": "3" }
-      ],
-      "zones": [],
-      "arrows": [],
-      "measures": []
-    },
-    {
-      "id": "drill-20",
-      "updatedAt": "2026-12-29T12:00:00.000Z",
-      "pitchView": "full",
-      "pitchFormat": "7v7",
-      "meta": {
-        "title": "1v1 försvara eget mål",
-        "phase": "Försvarsspel",
-        "theme": "Förhindra och rädda avslut",
-        "players": "8–12 spelare",
-        "area": "20 × 15 m",
-        "time": "12",
-        "org": "Försvarare saktar in anfallaren, styr mot svagare fot och förhindrar avslut.",
-        "coaching": "• Låg tyngdpunkt\n• Slå inte in foten för tidigt\n• Styr utåt",
-        "progression": "Lägg till ett minimål som försvararen kan göra mål i vid brytning."
-      },
-      "items": [
-        { "id": "pb1", "type": "player-blue", "x": 340, "y": 350, "label": "1" },
-        { "id": "pr1", "type": "player-red", "x": 620, "y": 350, "label": "1" },
-        { "id": "b1", "type": "ball", "x": 368, "y": 350 }
+        {
+          "id": "b1",
+          "type": "ball",
+          "x": 500,
+          "y": 350
+        },
+        {
+          "id": "pb1",
+          "type": "player-blue",
+          "x": 260,
+          "y": 240,
+          "label": "1"
+        },
+        {
+          "id": "pb2",
+          "type": "player-blue",
+          "x": 260,
+          "y": 460,
+          "label": "2"
+        },
+        {
+          "id": "pb3",
+          "type": "player-blue",
+          "x": 420,
+          "y": 350,
+          "label": "3"
+        },
+        {
+          "id": "pr1",
+          "type": "player-red",
+          "x": 740,
+          "y": 240,
+          "label": "1"
+        },
+        {
+          "id": "pr2",
+          "type": "player-red",
+          "x": 740,
+          "y": 460,
+          "label": "2"
+        },
+        {
+          "id": "pr3",
+          "type": "player-red",
+          "x": 580,
+          "y": 350,
+          "label": "3"
+        }
       ],
       "zones": [],
       "arrows": [],
@@ -570,381 +250,59 @@
     }
   ],
   "physExercises": [
-    { "id": "phys-uppvarmning", "title": "Uppvärmning (förberedelseträning)", "quality": "Rörlighet", "sets": "1", "reps": "10 min", "rest": "-", "time": "10", "intensity": "Låg", "equipment": "Koner, bollar", "desc": "Rörlig och lekfull uppvärmning i början av passet för att få barnen varma och förberedda.", "image": null },
-    { "id": "phys-1", "title": "Koordinationsstege – Snabba fötter", "quality": "Koordination", "sets": "3", "reps": "2 vändor", "rest": "40 sek", "time": "10", "intensity": "Hög", "equipment": "Stege, koner", "desc": "Snabba fötter i varje ruta följt av 5 m acceleration.", "image": null },
-    { "id": "phys-2", "title": "Explosiva 3-stegssprints", "quality": "Snabbhet", "sets": "4", "reps": "10 m", "rest": "60 sek", "time": "10", "intensity": "Max", "equipment": "Koner", "desc": "Reaktionsstart på signal med fokus på första tre stegen.", "image": null },
-    { "id": "phys-3", "title": "Knäkontroll & enbensbalans", "quality": "Styrka", "sets": "3", "reps": "8/ben", "rest": "30 sek", "time": "8", "intensity": "Medel", "equipment": "Egen vikt", "desc": "Kontrollerade sidohopp med 2 sek stopp. Knä över tå.", "image": null },
-    { "id": "phys-5", "title": "Sidohopp över kon", "quality": "Koordination", "sets": "3", "reps": "12 hopp", "rest": "40 sek", "time": "8", "intensity": "Medel", "equipment": "Koner", "desc": "Mjuka landningar med båda fötterna parallellt över låg kon.", "image": null },
-    { "id": "phys-6", "title": "Riktningsbyte i T-bana", "quality": "Koordination", "sets": "3", "reps": "3 varv", "rest": "60 sek", "time": "10", "intensity": "Hög", "equipment": "Koner", "desc": "Sprint framåt, sidledsförflyttning och snabb vändning.", "image": null },
-    { "id": "phys-7", "title": "Spegelleken (reaktion & fotarbete)", "quality": "Koordination", "sets": "4", "reps": "20 sek", "rest": "40 sek", "time": "8", "intensity": "Hög", "equipment": "Koner", "desc": "Två och två mitt emot varandra. Den ena leder rörelser i sidled, den andra speglar.", "image": null },
-    { "id": "phys-8", "title": "Dynamisk höftöppnare (Open the gate)", "quality": "Rörlighet", "sets": "2", "reps": "20 m", "rest": "20 sek", "time": "6", "intensity": "Låg", "equipment": "Egen vikt", "desc": "Lätt jogg med cirklar i höftleden både utåt och inåt.", "image": null },
-    { "id": "phys-9", "title": "Världens bästa stretch", "quality": "Rörlighet", "sets": "2", "reps": "5/sida", "rest": "20 sek", "time": "7", "intensity": "Låg", "equipment": "Egen vikt", "desc": "Utfallssteg med armbåge mot mark följt av rotation uppåt.", "image": null },
-    { "id": "phys-10", "title": "Fotledsrörlighet vid kon", "quality": "Rörlighet", "sets": "2", "reps": "10/ben", "rest": "20 sek", "time": "5", "intensity": "Låg", "equipment": "Koner", "desc": "Knäböj framåt över tå utan att hälen släpper marken.", "image": null },
-    { "id": "phys-11", "title": "Fallande starter 15 m", "quality": "Snabbhet", "sets": "4", "reps": "15 m", "rest": "60 sek", "time": "10", "intensity": "Max", "equipment": "Koner", "desc": "Luta framåt tills balansen släpper och accelerera explosivt.", "image": null },
-    { "id": "phys-12", "title": "Reaktionsstart med bollsläpp", "quality": "Snabbhet", "sets": "4", "reps": "10 m", "rest": "60 sek", "time": "8", "intensity": "Max", "equipment": "Bollar, koner", "desc": "Tränaren släpper boll, spelaren reagerar och hinner ikapp innan andra studsen.", "image": null },
-    { "id": "phys-13", "title": "Flygande sprints 20 m", "quality": "Snabbhet", "sets": "3", "reps": "20 m", "rest": "90 sek", "time": "10", "intensity": "Max", "equipment": "Koner", "desc": "Stegrande fart 10 m följt av maxlöpning i 20 m.", "image": null },
-    { "id": "phys-14", "title": "Plankan med axelklapp", "quality": "Styrka", "sets": "3", "reps": "30 sek", "rest": "30 sek", "time": "6", "intensity": "Medel", "equipment": "Egen vikt", "desc": "Rak bål och stabil höft medan man växelvis nuddar motsatt axel.", "image": null },
-    { "id": "phys-15", "title": "Utfallssteg med bollrotation", "quality": "Styrka", "sets": "3", "reps": "10/ben", "rest": "40 sek", "time": "8", "intensity": "Medel", "equipment": "Boll", "desc": "Stort steg framåt, rak rygg och vrid bollen över främre knät.", "image": null },
-    { "id": "phys-16", "title": "Skater jumps (Sidostegshopp)", "quality": "Styrka", "sets": "3", "reps": "12/ben", "rest": "45 sek", "time": "8", "intensity": "Hög", "equipment": "Egen vikt", "desc": "Explosivt hopp i sidled, landa mjukt på ett ben och stabilisera.", "image": null },
-    { "id": "phys-17", "title": "Spelbaserade intervaller 4×2 min", "quality": "Uthållighet", "sets": "4", "reps": "2 min", "rest": "1 min", "time": "12", "intensity": "Hög", "equipment": "Bollar, västar", "desc": "Smålagsspel 3v3 med högt tempo och kort vila.", "image": null },
-    { "id": "phys-18", "title": "Box-to-box tempoväxlingar", "quality": "Uthållighet", "sets": "2", "reps": "4 min", "rest": "90 sek", "time": "10", "intensity": "Hög", "equipment": "Koner", "desc": "Löpning mellan straffområden med varierande tempo (jogg / 80%).", "image": null },
-    { "id": "phys-19", "title": "Bollstafett med löpning", "quality": "Uthållighet", "sets": "3", "reps": "90 sek", "rest": "60 sek", "time": "9", "intensity": "Hög", "equipment": "Bollar, koner", "desc": "Lagtävling där spelarna driver boll runt konbana och passar nästa.", "image": null },
-    { "id": "phys-20", "title": "Rondokondition 5v2", "quality": "Uthållighet", "sets": "3", "reps": "3 min", "rest": "60 sek", "time": "12", "intensity": "Medel", "equipment": "Bollar, västar", "desc": "Högintensiv rondo där försvararna byts var 45:e sekund.", "image": null }
-  ],
-  "sessions": [
     {
-      "id": "sess-1",
-      "title": "Tisdagspass – Speluppbyggnad & Knäkontroll",
-      "date": "2026-12-01",
-      "phase": "Anfallsspel",
-      "focus": "Komma rättvänd och spela förbi första pressled",
-      "goal": "Idag fokuserar vi på anfallsspel med betoning på speluppbyggnad.",
-      "notes": "Bra energi i gruppen.",
-      "focusTags": ["Rättvänd", "Spelbarhet", "Rörlighet", "Styrka"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-kif-rondo", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-3", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
+      "id": "phys-uppvarmning",
+      "title": "Uppvärmning (förberedelseträning)",
+      "quality": "Rörlighet",
+      "sets": "1",
+      "reps": "10 min",
+      "rest": "-",
+      "time": "10",
+      "intensity": "Låg",
+      "equipment": "Koner, bollar",
+      "desc": "Rörlig och lekfull uppvärmning i början av passet för att få barnen varma och förberedda.",
+      "image": null
     },
     {
-      "id": "sess-2",
-      "title": "Torsdagspass – Kontring & Snabbhet",
-      "date": "2026-12-03",
-      "phase": "Anfallsspel",
-      "focus": "Explosiva starter och snabb omställning",
-      "goal": "Fart i första touchen och våga hota i djupled!",
-      "notes": "",
-      "focusTags": ["Djupledsspel", "Snabbhet", "Rörlighet", "Styrka"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "phys", "id": "phys-2", "duration": 10, "station": "A" },
-        { "kind": "drill", "id": "drill-6", "duration": 15, "station": "A" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
+      "id": "phys-1",
+      "title": "Koordinationsstege – Snabba fötter",
+      "quality": "Koordination",
+      "sets": "3",
+      "reps": "2 vändor",
+      "rest": "40 sek",
+      "time": "10",
+      "intensity": "Hög",
+      "equipment": "Stege, koner",
+      "desc": "Snabba fötter i varje ruta följt av 5 m acceleration.",
+      "image": null
     },
     {
-      "id": "sess-3",
-      "title": "Måndagspass – Press & Täckning",
-      "date": "2026-12-07",
-      "phase": "Försvarsspel",
-      "focus": "Återerövring genom press och täckning",
-      "goal": "Hjälp varandra och prata hela tiden i försvarsspelet.",
-      "notes": "",
-      "focusTags": ["Press", "Täckning", "Rörlighet", "Styrka"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-15", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-16", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
+      "id": "phys-2",
+      "title": "Explosiva 3-stegssprints",
+      "quality": "Snabbhet",
+      "sets": "4",
+      "reps": "10 m",
+      "rest": "60 sek",
+      "time": "10",
+      "intensity": "Max",
+      "equipment": "Koner",
+      "desc": "Reaktionsstart på signal med fokus på första tre stegen.",
+      "image": null
     },
     {
-      "id": "sess-4",
-      "title": "Avslutspass – Inlägg & Boxspel",
-      "date": "2026-12-08",
-      "phase": "Anfallsspel",
-      "focus": "Komma till avslut och göra mål",
-      "goal": "Våga ta avslut med självförtroende.",
-      "notes": "",
-      "focusTags": ["Färdigheter med boll", "Beslutsfattande", "Rörlighet"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-8", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-9", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-5",
-      "title": "Omställningspass – Reagera på 5 sek",
-      "date": "2026-12-10",
-      "phase": "Omställning",
-      "focus": "Omedelbar reaktion vid bollvinst och bollförlust",
-      "goal": "Först på bollen efter omställning!",
-      "notes": "",
-      "focusTags": ["Beslutsfattande", "Uthållighet", "Rörlighet"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-11", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-12", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-6",
-      "title": "Koordinations- & Rondo-pass",
-      "date": "2026-12-11",
-      "phase": "Anfallsspel",
-      "focus": "Snabba fötter och korta passningar",
-      "goal": "Lätta på fötterna och alltid spelbar.",
-      "notes": "",
-      "focusTags": ["Koordination", "Spelavstånd", "Rörlighet"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-1", "duration": 10, "station": "" },
-        { "kind": "drill", "id": "drill-4", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-5", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-7",
-      "title": "Hög press & Spelvändning",
-      "date": "2026-12-12",
-      "phase": "Försvarsspel",
-      "focus": "Förhindra speluppbyggnad",
-      "goal": "Stäng centralt och styr ut mot kanten.",
-      "notes": "",
-      "focusTags": ["Press", "Centrering", "Styrka"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-17", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-18", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-8",
-      "title": "Boxförsvar & Målvaktsfokus",
-      "date": "2026-12-13",
-      "phase": "Försvarsspel",
-      "focus": "Förhindra och rädda avslut",
-      "goal": "Skydda eget mål med mod och tydlig markering.",
-      "notes": "",
-      "focusTags": ["Markering", "Täckning", "Rörlighet"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-19", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-20", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-9",
-      "title": "Snabbhet & Kontring 3v2",
-      "date": "2026-12-14",
-      "phase": "Anfallsspel",
-      "focus": "Explosiva övertag i anfall",
-      "goal": "Ta fart mot försvararna och släpp bollen i rätt läge.",
-      "notes": "",
-      "focusTags": ["Snabbhet", "Djupledsspel"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-11", "duration": 10, "station": "" },
-        { "kind": "drill", "id": "drill-7", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-10",
-      "title": "Uthållighet & Smålagsspel",
-      "date": "2026-12-15",
-      "phase": "Omställning",
-      "focus": "Hålla tempo i båda riktningar",
-      "goal": "Orka ta löpningarna både framåt och hemåt.",
-      "notes": "",
-      "focusTags": ["Uthållighet", "Omställning"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-17", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-13", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-11",
-      "title": "Stationspass – Teknik & Fys",
-      "date": "2026-12-16",
-      "phase": "Anfallsspel",
-      "focus": "Parallella stationer med hög delaktighet",
-      "goal": "Fullt fokus på varje station innan byte.",
-      "notes": "",
-      "focusTags": ["Koordination", "Styrka", "Färdigheter med boll"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "A" },
-        { "kind": "phys", "id": "phys-1", "duration": 8, "station": "A" },
-        { "kind": "drill", "id": "drill-10", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-12",
-      "title": "Speluppbyggnad & Spelbredd",
-      "date": "2026-12-17",
-      "phase": "Anfallsspel",
-      "focus": "Använda hela planens bredd",
-      "goal": "Spela bollen från kant till kant för att hitta ytor.",
-      "notes": "",
-      "focusTags": ["Spelbredd", "Spelvändning"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-kif-rondo", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-5", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-13",
-      "title": "Hemåtlöpning & Försvarsmod",
-      "date": "2026-12-18",
-      "phase": "Omställning",
-      "focus": "Jobba hem med fart",
-      "goal": "Aldrig ge upp en löpning hemåt.",
-      "notes": "",
-      "focusTags": ["Nedflyttning", "Uthållighet"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-18", "duration": 10, "station": "" },
-        { "kind": "drill", "id": "drill-14", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-14",
-      "title": "Väggspel & Kombinationer",
-      "date": "2026-12-19",
-      "phase": "Anfallsspel",
-      "focus": "Snabba väggspel förbi motståndare",
-      "goal": "Passa och spring i nästa yta.",
-      "notes": "",
-      "focusTags": ["Väggspel", "Spelbarhet"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-4", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-10", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-15",
-      "title": "1v1 Anfall & Försvar",
-      "date": "2026-12-20",
-      "phase": "Anfallsspel",
-      "focus": "Våga utmana i båda riktningar",
-      "goal": "Ha mod med bollen och tålamod utan boll.",
-      "notes": "",
-      "focusTags": ["Utmana / finta / dribbla", "Press"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-8", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-20", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-16",
-      "title": "Matchförberedande lätt pass",
-      "date": "2026-12-21",
-      "phase": "Anfallsspel",
-      "focus": "Glädje, skärpa och enkla kombinationer",
-      "goal": "Bra känsla inför helgens match!",
-      "notes": "",
-      "focusTags": ["Tillåtande miljö", "Rörlighet"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-8", "duration": 6, "station": "" },
-        { "kind": "drill", "id": "drill-kif-rondo", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 20, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-17",
-      "title": "Zonförsvar & Överflyttning",
-      "date": "2026-12-22",
-      "phase": "Försvarsspel",
-      "focus": "Flytta tillsammans som lag",
-      "goal": "Håll ihop laget centralt.",
-      "notes": "",
-      "focusTags": ["Zonmarkering", "Överflyttning"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-18", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-18",
-      "title": "Styrka & Spänst med boll",
-      "date": "2026-12-23",
-      "phase": "Anfallsspel",
-      "focus": "Grundstyrka i ben och bål",
-      "goal": "Kvalitet i varje repetition.",
-      "notes": "",
-      "focusTags": ["Styrka", "Rörlighet"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-14", "duration": 6, "station": "" },
-        { "kind": "phys", "id": "phys-15", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-19",
-      "title": "Reaktionssnabbhet & Avslut",
-      "date": "2026-12-26",
-      "phase": "Anfallsspel",
-      "focus": "Snabb reaktion till skott",
-      "goal": "Var på tå i varje moment.",
-      "notes": "",
-      "focusTags": ["Snabbhet", "Uppfattningsförmåga"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-12", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-10", "duration": 12, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 25, "station": "" }
-      ]
-    },
-    {
-      "id": "sess-20",
-      "title": "Jullovspass – Extra mycket matchspel",
-      "date": "2026-12-28",
-      "phase": "Anfallsspel",
-      "focus": "Spelglädje och kreativitet",
-      "goal": "Ha kul och testa nya finter!",
-      "notes": "",
-      "focusTags": ["Tillåtande miljö", "Färdigheter med boll"],
-      "items": [
-        { "kind": "phys", "id": "phys-uppvarmning", "duration": 10, "station": "" },
-        { "kind": "phys", "id": "phys-3", "duration": 8, "station": "" },
-        { "kind": "drill", "id": "drill-kif-rondo", "duration": 15, "station": "" },
-        { "kind": "drill", "id": "drill-spel-fullplan", "duration": 30, "station": "" }
-      ]
+      "id": "phys-3",
+      "title": "Knäkontroll & enbensbalans",
+      "quality": "Styrka",
+      "sets": "3",
+      "reps": "8/ben",
+      "rest": "30 sek",
+      "time": "8",
+      "intensity": "Medel",
+      "equipment": "Egen vikt",
+      "desc": "Kontrollerade sidohopp med 2 sek stopp. Knä över tå.",
+      "image": null
     }
   ],
-  "trainingLogs": [
-    { "id": "log-1", "sessionId": "sess-1", "date": "2026-12-01", "note": "Högt tempo och fin energi.", "focusTags": ["Rättvänd", "Spelbarhet", "Rörlighet", "Styrka"] },
-    { "id": "log-2", "sessionId": "sess-2", "date": "2026-12-03", "note": "Bra fart i djupled.", "focusTags": ["Djupledsspel", "Snabbhet", "Rörlighet", "Styrka"] },
-    { "id": "log-3", "sessionId": "sess-3", "date": "2026-12-07", "note": "Tydligare kommunikation i försvaret.", "focusTags": ["Press", "Täckning", "Rörlighet", "Styrka"] },
-    { "id": "log-4", "sessionId": "sess-4", "date": "2026-12-08", "note": "Många fina mål efter inlägg.", "focusTags": ["Färdigheter med boll", "Beslutsfattande", "Rörlighet"] },
-    { "id": "log-5", "sessionId": "sess-5", "date": "2026-12-10", "note": "Snabba omställningar!", "focusTags": ["Beslutsfattande", "Uthållighet", "Rörlighet"] },
-    { "id": "log-6", "sessionId": "sess-6", "date": "2026-12-11", "note": "Smidiga fötter på stegen.", "focusTags": ["Koordination", "Spelavstånd", "Rörlighet"] },
-    { "id": "log-7", "sessionId": "sess-7", "date": "2026-12-12", "note": "Stängde centralt bra.", "focusTags": ["Press", "Centrering", "Styrka"] },
-    { "id": "log-8", "sessionId": "sess-8", "date": "2026-12-13", "note": "Målvakterna briljerade.", "focusTags": ["Markering", "Täckning", "Rörlighet"] },
-    { "id": "log-9", "sessionId": "sess-9", "date": "2026-12-14", "note": "Explosiva starter.", "focusTags": ["Snabbhet", "Djupledsspel"] },
-    { "id": "log-10", "sessionId": "sess-10", "date": "2026-12-15", "note": "Bra flås hela passet.", "focusTags": ["Uthållighet"] },
-    { "id": "log-11", "sessionId": "sess-11", "date": "2026-12-16", "note": "Stationsbytena flöt smidigt.", "focusTags": ["Koordination", "Styrka", "Färdigheter med boll"] },
-    { "id": "log-12", "sessionId": "sess-12", "date": "2026-12-17", "note": "Fina spelvändningar.", "focusTags": ["Spelbredd", "Spelvändning"] },
-    { "id": "log-13", "sessionId": "sess-13", "date": "2026-12-18", "note": "Grymma hemåtlöpningar.", "focusTags": ["Nedflyttning", "Uthållighet"] },
-    { "id": "log-14", "sessionId": "sess-14", "date": "2026-12-19", "note": "Många väggspel satt.", "focusTags": ["Väggspel", "Spelbarhet"] },
-    { "id": "log-15", "sessionId": "sess-15", "date": "2026-12-20", "note": "Modiga 1v1-dueller.", "focusTags": ["Utmana / finta / dribbla", "Press"] },
-    { "id": "log-16", "sessionId": "sess-16", "date": "2026-12-21", "note": "Avslappnat och glatt.", "focusTags": ["Tillåtande miljö", "Rörlighet"] },
-    { "id": "log-17", "sessionId": "sess-17", "date": "2026-12-22", "note": "Kompakt lag i sidled.", "focusTags": ["Zonmarkering", "Överflyttning"] },
-    { "id": "log-18", "sessionId": "sess-18", "date": "2026-12-23", "note": "Stark insats i bålövningarna.", "focusTags": ["Styrka", "Rörlighet"] },
-    { "id": "log-19", "sessionId": "sess-19", "date": "2026-12-26", "note": "Skarpa avslut.", "focusTags": ["Snabbhet", "Uppfattningsförmåga"] },
-    { "id": "log-20", "sessionId": "sess-20", "date": "2026-12-28", "note": "Härlig stämning i matchspelet!", "focusTags": ["Tillåtande miljö", "Färdigheter med boll"] }
-  ]
+  "sessions": [],
+  "trainingLogs": []
 }
